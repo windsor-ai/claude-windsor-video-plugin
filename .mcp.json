@@ -1,0 +1,7 @@
+{
+  "windsor-video": {
+    "type": "http",
+    "url": "https://mcp.windsor.ai/video/",
+    "description": "Windsor.ai for YouTube & Video: YouTube channel analytics and followed public channels"
+  }
+}

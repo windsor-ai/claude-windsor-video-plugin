@@ -1,0 +1,15 @@
+{
+  "name": "windsor-video",
+  "owner": {
+    "name": "Windsor.ai"
+  },
+  "description": "Windsor.ai for YouTube & Video: YouTube channel analytics, top videos, audience, traffic sources, retention and competitor channels in Claude.",
+  "plugins": [
+    {
+      "name": "windsor-video",
+      "displayName": "Windsor.ai for YouTube & Video",
+      "description": "YouTube channel analytics in Claude through Windsor.ai, with tools built for video: daily views, watch time, average view duration, likes, comments, shares and subscribers gained and lost; top videos by views, watch time or engagement; audience by age, gender, country, device and subscribed status; traffic sources and the YouTube search terms behind them; the retention curve of a video; and a comparison of public competitor channels you follow. Read-only.",
+      "source": "./"
+    }
+  ]
+}
