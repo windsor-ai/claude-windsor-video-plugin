@@ -1,0 +1,34 @@
+{
+  "name": "windsor-video",
+  "displayName": "Windsor.ai for YouTube & Video",
+  "version": "0.1.0",
+  "description": "YouTube channel analytics in Claude through Windsor.ai, with tools built for video: daily views, watch time, average view duration, likes, comments, shares and subscribers gained and lost; top videos by views, watch time or engagement; audience by age, gender, country, device and subscribed status; traffic sources and the YouTube search terms behind them; the retention curve of a video; and a comparison of public competitor channels you follow. Read-only.",
+  "author": {
+    "name": "Windsor.ai",
+    "email": "support@windsor.ai",
+    "url": "https://windsor.ai"
+  },
+  "repository": "https://github.com/windsor-ai/claude-windsor-video-plugin",
+  "homepage": "https://windsor.ai",
+  "documentationUrl": "https://github.com/windsor-ai/claude-windsor-video-plugin#readme",
+  "supportUrl": "https://windsor.ai/contact-us/",
+  "privacyPolicyUrl": "https://windsor.ai/privacy-statement/",
+  "termsOfServiceUrl": "https://windsor.ai/terms-of-service/",
+  "icon": "assets/icon.png",
+  "keywords": [
+    "youtube",
+    "youtube-analytics",
+    "video",
+    "video-analytics",
+    "watch-time",
+    "subscribers",
+    "audience-retention",
+    "traffic-sources",
+    "competitor-analysis",
+    "creators",
+    "content-strategy",
+    "agency",
+    "mcp"
+  ],
+  "license": "MIT"
+}
